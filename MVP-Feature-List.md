@@ -24,7 +24,7 @@
 - Logged-in users can add a class and/or drop a class for students.
 - Logged-in users can view a students schedule and manage enrollment without schedule conflicts. 
 
-BONUS FEATURES
+# BONUS FEATURES
 ## 9.  Search
 - Logged-in users can search for students, teachers, and classes by name. 
 
