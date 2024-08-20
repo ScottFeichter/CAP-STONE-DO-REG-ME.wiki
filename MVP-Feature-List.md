@@ -10,7 +10,7 @@
 ## 4. Quarters
 - Logged-in users can create, read, update, and delete an academic quarter.
 
-## 5. Discount 
+## 5. Discounts 
 - Logged-in users can create, read, update, and delete a discount rate.
 
 ## 6. Students
