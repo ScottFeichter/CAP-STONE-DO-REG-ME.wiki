@@ -1,5 +1,3 @@
-Welcome to the CAP-STONE-DO-REG-ME wiki!
-
 You are a registrar at an educational institution.
 
 It is your primary duty to connect the dots between students, teachers, staff, and facilities.
