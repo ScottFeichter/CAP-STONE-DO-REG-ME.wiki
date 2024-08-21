@@ -1,4 +1,4 @@
-# I. Departments
+# Departments
 ### a. employeeDepartments
 - Logged-in users can create, read, update, and delete an employee department.
 
