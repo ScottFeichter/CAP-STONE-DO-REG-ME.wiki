@@ -5,3 +5,7 @@
 ## Home - Main Nav/To Do
 
 ![DRM Home drawio](https://github.com/user-attachments/assets/244a73e7-488d-4718-b62f-9df024c55941)
+
+## New Department - Form
+
+![DRM New Department Form drawio](https://github.com/user-attachments/assets/be878762-af4e-420e-9b02-b20b2a75da3b)
