@@ -38,7 +38,7 @@
     * I can log out of my account and be redirected to a page displaying recent FauxTweets.
       * So that I can easily log out to keep my information secure.
 
-## 1. Departments
+## Departments
 
 ### Create employeeDepartments and academicDepartments
 
@@ -73,7 +73,7 @@
     * I can click "Delete" to permanently delete a department I have posted.
       * So that when I realize the department is no longer needed I can delete it.
 
-## 2. Employees including admins, staffs, and teachers
+## Employees including admins, staffs, and teachers
 
 ### Create Employees including admins, staffs, and teachers
 
