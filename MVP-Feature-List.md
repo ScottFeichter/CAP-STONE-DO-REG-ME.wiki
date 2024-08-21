@@ -15,47 +15,47 @@
 ### II. Staffs
 - Logged-in users can create, read, update, and delete a staff. 
 
-### c. Teachers
+### III. Teachers
 - Logged-in users can create, read, update, and delete a teacher. 
 
 
-# III. Physical
-### a. Branches
+# Physical
+### I. Branches
 - Logged-in users can create, read, update, and delete a branch. 
 
-### b. Facilities
+### II. Facilities
 - Logged-in users can create, read, update, and delete a facility. 
 
 
-# IV. Classes
-### a. classNames
+# Classes
+### I. classNames
 - Logged-in users can create and read className.
 
-### b. classType
+### II. classType
 - Logged-in users can create and read a classType.
 
-### c. academicQuarters
+### III. academicQuarters
 - Logged-in users can create and read and academic quarter.
 
-### d. classInstances
+### IV. classInstances
 - Logged-in users can create, read, update, and delete a facility.
 - Logged-in users can add a classInstance and/or drop a classInstance for students.
 
 
-# V. Students
-### a. meansDiscounts 
+# Students
+### I. meansDiscounts 
 - Logged-in users can create, read, update, and delete a discount rate.
 
-### b. Students
+### II. Students
 - Logged-in users can create, read, update, and delete a student. 
 - Logged-in users can view a students schedule and manage enrollment without schedule conflicts. 
 
 
-# VI. BONUS FEATURES
-### a.  Search
+# BONUS FEATURES
+### I.  Search
 - Logged-in users can search for students, teachers, and classes by name. 
 
-### b. Notifications
+### II. Notifications
 - Users can be notified via email of a change in enrollment.
 
 
