@@ -1,4 +1,4 @@
-## I. Departments
+# I. Departments
 ### a. employeeDepartments
 - Logged-in users can create, read, update, and delete an employee department.
 
@@ -6,7 +6,7 @@
 - Logged-in users can create, read, update, and delete an academic department.
 
 
-## II. Employees
+# II. Employees
 ### a. Admins
 - You as the app user are an administrator!
 - For the cap stone version of this app, all app users are administrators!
@@ -19,7 +19,7 @@
 - Logged-in users can create, read, update, and delete a teacher. 
 
 
-## III. Physical
+# III. Physical
 ### a. Branches
 - Logged-in users can create, read, update, and delete a branch. 
 
@@ -27,7 +27,7 @@
 - Logged-in users can create, read, update, and delete a facility. 
 
 
-## IV. Classes
+# IV. Classes
 ### a. classNames
 - Logged-in users can create and read className.
 
@@ -42,7 +42,7 @@
 - Logged-in users can add a classInstance and/or drop a classInstance for students.
 
 
-## V. Students
+# V. Students
 ### a. meansDiscounts 
 - Logged-in users can create, read, update, and delete a discount rate.
 
@@ -51,7 +51,7 @@
 - Logged-in users can view a students schedule and manage enrollment without schedule conflicts. 
 
 
-## VI. BONUS FEATURES
+# VI. BONUS FEATURES
 ### a.  Search
 - Logged-in users can search for students, teachers, and classes by name. 
 
