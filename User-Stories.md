@@ -38,68 +38,68 @@
     * I can log out of my account and be redirected to a page displaying recent FauxTweets.
       * So that I can easily log out to keep my information secure.
 
-## 1. FauxTweets
+## 1. Departments
 
-### Create FauxTweets
+### Create employeeDepartments and academicDepartments
 
-* As a logged in user, I want to be able to post new FauxTweets.
-  * When I'm on the `/new-fauxtweet` page:
-    * I can write and submit a new FauxTweet.
-      * So that I can share my thoughts and memes with my friends.
+* As a logged in user, I want to be able to post new employee departments and academic departements.
+  * When I'm on the `/new-employeeDepartment` or `/new-academicDepartment` page:
+    * I can create and submit a new employment department or new academic department.
+      * So that I can expand the categories for employees and teachers.
 
-### Viewing FauxTweets
+### Viewing employeeDepartments
 
-* As a logged in _or_ logged out user, I want to be able to view a selection of the most recent FauxTweets.
-  * When I'm on the `/fauxtweets` page:
-    * I can view the ten most recently posted FauxTweets.
-      * So that I can read and interact with the thoughts and memes of my friends.
+* As a logged in user, I want to be able to view a selection of all employee departments or academic departments.
+  * When I'm on the `/employeeDepartments` or `/academicDepartments` page:
+    * I can view the ten most recently posted employeeDepartments or academicDepartments.
+      * So that I can read and understand how employees and academics are categorized.
 
-* As a logged in _or_ logged out user, I want to be able to view a specific FauxTweet and its associated FauxComments and FauxLikes.
-  * When I'm on the `/fauxtweets/:id` page:
-    * I can view the content of the FauxTweet, as well as the associated FauxComments and FauxLikes.
-      * So that I can read and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the FauxComments.
+* As a logged in user, I want to be able to view a specific department and its associated employees or teachers.
+  * When I'm on the `/employeeDepartments/:id` or `/academicDepartments/:id`page:
+    * I can view the description of the department and it's members.
+      * So that I can read and understand the nature of these departments.
 
-### Updating FauxTweets
+### Updating employeeDepartments
 
-* As a logged in user, I want to be able to edit my FauxTweets by clicking an Edit button associated with the FauxTweet anywhere that FauxTweet appears.
-  * When I'm on the `/fauxtweets`, `/fauxtweets/:id`, or `/users/:id/fauxtweets` pages:
-    * I can click "Edit" to make permanent changes to FauxTweets I have posted.
-      * So that I can fix any errors I make in my FauxTweets.
+* As a logged in user, I want to be able to edit my employeeDepartments or academicDepartments by clicking an Edit button associated with the department.
+  * When I'm on the `/employeeDepartments`, `/employeeDepartments/:id`, or `/academicDepartments`, `/academicDepartments/:id` pages:
+    * I can click "Edit" to make permanent changes to employeeDepartments or academicDepartments I have posted.
+      * So that I can fix any errors I make in my employeeDepartments or academicDepartments.
 
-### Deleting FauxTweets
+### Deleting employeeDepartments
 
-* As a logged in user, I want to be able to delete my FauxTweets by clicking a Delete button associated with the FauxTweet anywhere that FauxTweet appears.
-  * When I'm on the `/fauxtweets`, `/fauxtweets/:id`, or `/users/:id/fauxtweets` pages:
-    * I can click "Delete" to permanently delete a FauxTweet I have posted.
-      * So that when I realize I shouldn't have publicly said something, I can easily remove it.
+* As a logged in user, I want to be able to delete my employeeDepartments or academicDepartments by clicking a Delete button associated with the department.
+  * When I'm on the `/employeeDepartments` or `/academicDepartments/`:
+    * I can click "Delete" to permanently delete a department I have posted.
+      * So that when I realize the department is no longer needed I can delete it.
 
-## 2. Comments
+## 2. Employees including admins, staffs, and teachers
 
-### Create Comments
+### Create Employees including admins, staffs, and teachers
 
-* As a logged in user, I want to be able to post new comments.
-  * When I'm on the `/fauxtweets` page:
-    * I should be able to click on the "create comment" button.
-    * I can write and submit a new comment on a FauxTweet.
-    * So that I can share my comments with my friends about that FauxTweet.
+* As a logged in user, I want to be able to post new Employees including admins, staffs, and teachers.
+  * For example when I'm on the `/admins` page:
+    * I should be able to click on the "create admin" button.
+    * I can configure and submit a new admin to the admins table.
+    * So that I can organize employees groupings such as admins, staffs, and teachers to my liking.
 
-### Viewing Comments
+### Viewing Employees including admins, staffs, and teachers
 
-* As a logged in _or_ logged out user, I want to be able to view a selection of the most recent comments on a FauxTweet.
-  * When I'm on the `/fauxtweets` page:
-    * I can view the ten most recently posted comments.
-      * So that I can read and interact with the thoughts and memes of my friends.
+* As a logged in user, I want to be able to view a selection of the most recent Employees including admins, staffs, and teachers on a FauxTweet.
+  * For example, when I'm on the `/staffs` page:
+    * I can view the ten most recently posted staff employees.
+      * So that I can read and examine who belongs to this list and make changes as needed.
 
-### Updating Comments
+### Updating Employees including admins, staffs, and teachers
 
-* As a logged in user, I want to be able to edit my comments by clicking an Edit button associated with the FauxTweet.
-  * When I'm on the `/fauxtweets/:id`, or `/users/:id/fauxtweets` pages:
-    * I can click "Edit" to make permanent changes to comments that I have posted.
-      * So that I can fix any errors I make in my comments.
+* As a logged in user, I want to be able to edit my Employees including admins, staffs, and teachers by clicking an Edit button associated with the FauxTweet.
+  * When I'm on the `/teachers/:id` page:
+    * I can click "Edit" to make permanent changes to a teacher that I have posted.
+      * So that I can fix any errors I make in my Employees tables including admins, staffs, and teachers.
 
-### Deleting Comments
+### Deleting Employees including admins, staffs, and teachers
 
-* As a logged in user, I want to be able to delete my comments by clicking a Delete button associated with the FauxTweet.
-  * When I'm on the `/fauxtweets/:id`, or `/users/:id/fauxtweets` pages:
-    * I can click "Delete" to permanently delete a Comment I have posted.
-      * So that when I realize I shouldn't have publicly said something, I can easily remove it.
+* As a logged in user, I want to be able to delete admins, staffs, or teachers by clicking a Delete button associated with the employee.
+  * When I'm on the `/staffs/:id` page:
+    * I can click "Delete" to permanently delete a previously posted staff.
+      * So that when an staff member is no longer with the organization we can remove them from the list.
