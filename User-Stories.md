@@ -40,14 +40,14 @@
 
 ## Departments
 
-### Create employeeDepartments and academicDepartments
+### Create employee departments and academic departments
 
 * As a logged in user, I want to be able to post new employee departments and academic departements.
   * When I'm on the `/new-employeeDepartment` or `/new-academicDepartment` page:
     * I can create and submit a new employment department or new academic department.
       * So that I can expand the categories for employees and teachers.
 
-### Viewing employeeDepartments
+### Viewing employee departments and academic departments
 
 * As a logged in user, I want to be able to view a selection of all employee departments or academic departments.
   * When I'm on the `/employeeDepartments` or `/academicDepartments` page:
@@ -59,14 +59,14 @@
     * I can view the description of the department and it's members.
       * So that I can read and understand the nature of these departments.
 
-### Updating employeeDepartments
+### Updating employee departments and academic departments
 
 * As a logged in user, I want to be able to edit my employeeDepartments or academicDepartments by clicking an Edit button associated with the department.
   * When I'm on the `/employeeDepartments`, `/employeeDepartments/:id`, or `/academicDepartments`, `/academicDepartments/:id` pages:
     * I can click "Edit" to make permanent changes to employeeDepartments or academicDepartments I have posted.
       * So that I can fix any errors I make in my employeeDepartments or academicDepartments.
 
-### Deleting employeeDepartments
+### Deleting employee departments and academic departments
 
 * As a logged in user, I want to be able to delete my employeeDepartments or academicDepartments by clicking a Delete button associated with the department.
   * When I'm on the `/employeeDepartments` or `/academicDepartments/`:
@@ -75,7 +75,7 @@
 
 ## Employees including admins, staffs, and teachers
 
-### Create Employees including admins, staffs, and teachers
+### Create employees including admins, staffs, and teachers
 
 * As a logged in user, I want to be able to post new Employees including admins, staffs, and teachers.
   * For example when I'm on the `/admins` page:
@@ -83,21 +83,21 @@
     * I can configure and submit a new admin to the admins table.
     * So that I can organize employees groupings such as admins, staffs, and teachers to my liking.
 
-### Viewing Employees including admins, staffs, and teachers
+### Viewing employees including admins, staffs, and teachers
 
 * As a logged in user, I want to be able to view a selection of the most recent Employees including admins, staffs, and teachers on a FauxTweet.
   * For example, when I'm on the `/staffs` page:
     * I can view the ten most recently posted staff employees.
       * So that I can read and examine who belongs to this list and make changes as needed.
 
-### Updating Employees including admins, staffs, and teachers
+### Updating employees including admins, staffs, and teachers
 
 * As a logged in user, I want to be able to edit my Employees including admins, staffs, and teachers by clicking an Edit button associated with the FauxTweet.
   * When I'm on the `/teachers/:id` page:
     * I can click "Edit" to make permanent changes to a teacher that I have posted.
       * So that I can fix any errors I make in my Employees tables including admins, staffs, and teachers.
 
-### Deleting Employees including admins, staffs, and teachers
+### Deleting employees including admins, staffs, and teachers
 
 * As a logged in user, I want to be able to delete admins, staffs, or teachers by clicking a Delete button associated with the employee.
   * When I'm on the `/staffs/:id` page:
