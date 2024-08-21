@@ -8,7 +8,7 @@
 ## 2. Admins
 - You as the app user are an administrator!
 - For the cap stone version of this app, all app users are administrators!
-- Logged-in users can create, read, update, and delete a teacher. 
+- Logged-in users can create, read, update, and delete an admin. 
 
 ## 2. Staffs
 - Logged-in users can create, read, update, and delete a teacher. 
