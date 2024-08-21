@@ -19,7 +19,7 @@
 - Logged-in users can create, read, update, and delete a teacher. 
 
 
-# Physical
+# Resources
 ### I. Branches
 - Logged-in users can create, read, update, and delete a branch. 
 
