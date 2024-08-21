@@ -13,7 +13,7 @@
 - Logged-in users can create, read, update, and delete an admin. 
 
 ### b. Staffs
-- Logged-in users can create, read, update, and delete a teacher. 
+- Logged-in users can create, read, update, and delete a staff. 
 
 ### c. Teachers
 - Logged-in users can create, read, update, and delete a teacher. 
