@@ -1,18 +1,18 @@
 # Departments
-### a. employeeDepartments
+### I. employeeDepartments
 - Logged-in users can create, read, update, and delete an employee department.
 
-### b. academicDepartments
+### II. academicDepartments
 - Logged-in users can create, read, update, and delete an academic department.
 
 
-# II. Employees
-### a. Admins
+# Employees
+### I. Admins
 - You as the app user are an administrator!
 - For the cap stone version of this app, all app users are administrators!
 - Logged-in users can create, read, update, and delete an admin. 
 
-### b. Staffs
+### II. Staffs
 - Logged-in users can create, read, update, and delete a staff. 
 
 ### c. Teachers
