@@ -1,8 +1,8 @@
 # Departments
-### I. employeeDepartments
+### I. Employee Departments
 - Logged-in users can create, read, update, and delete an employee department.
 
-### II. academicDepartments
+### II. Academic Departments
 - Logged-in users can create, read, update, and delete an academic department.
 
 
