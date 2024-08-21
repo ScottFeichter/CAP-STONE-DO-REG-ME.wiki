@@ -38,7 +38,7 @@
 - Logged-in users can create and read and academic quarter.
 
 ### IV. classInstances
-- Logged-in users can create, read, update, and delete a facility.
+- Logged-in users can create, read, update, and delete a classInstance.
 - Logged-in users can add a classInstance and/or drop a classInstance for students.
 
 
