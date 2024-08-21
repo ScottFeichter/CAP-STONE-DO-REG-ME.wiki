@@ -29,13 +29,13 @@
 
 # Classes
 ### I. classNames
-- Logged-in users can create and read className.
+- Logged-in users can create and read a className.
 
 ### II. classType
 - Logged-in users can create and read a classType.
 
 ### III. academicQuarters
-- Logged-in users can create and read and academic quarter.
+- Logged-in users can create and read an academic quarter.
 
 ### IV. classInstances
 - Logged-in users can create, read, update, and delete a classInstance.
