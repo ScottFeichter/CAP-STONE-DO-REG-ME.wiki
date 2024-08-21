@@ -43,7 +43,7 @@
 
 
 # Students
-### I. meansDiscounts 
+### I. Means Based Discounts 
 - Logged-in users can create, read, update, and delete a discount rate.
 
 ### II. Students
