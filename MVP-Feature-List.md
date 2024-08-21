@@ -1,59 +1,59 @@
 ## I. Departments
-### A. employeeDepartments
+  ### a. employeeDepartments
 - Logged-in users can create, read, update, and delete an employee department.
 
-### B. academicDepartments
+### b. academicDepartments
 - Logged-in users can create, read, update, and delete an academic department.
 
 # II. Employees
-### A. Admins
+### a. Admins
 - You as the app user are an administrator!
 - For the cap stone version of this app, all app users are administrators!
 - Logged-in users can create, read, update, and delete an admin. 
 
-### B. Staffs
+### b. Staffs
 - Logged-in users can create, read, update, and delete a teacher. 
 
-### C. Teachers
+### c. Teachers
 - Logged-in users can create, read, update, and delete a teacher. 
 
 ## III. Physical
-### A. Branches
+### a. Branches
 - Logged-in users can create, read, update, and delete a branch. 
 
-### B. Facilities
+### b. Facilities
 - Logged-in users can create, read, update, and delete a facility. 
 
 ## IV. Classes
-### A. classNames
+### a. classNames
 - Logged-in users can create and read className.
 
-### B. classType
+### b. classType
 - Logged-in users can create and read a classType.
 
-### C. academicQuarters
+### c. academicQuarters
 - Logged-in users can create and read and academic quarter.
 
-### D. classInstances
+### d. classInstances
 - Logged-in users can create, read, update, and delete a facility.
 - Logged-in users can add a classInstance and/or drop a classInstance for students.
 
 
 ## V. Students
-### A. meansDiscounts 
+### a. meansDiscounts 
 - Logged-in users can create, read, update, and delete a discount rate.
 
-### B. Students
+### b. Students
 - Logged-in users can create, read, update, and delete a student. 
 - Logged-in users can view a students schedule and manage enrollment without schedule conflicts. 
 
 
 
-# BONUS FEATURES
-## 9.  Search
+## VI. BONUS FEATURES
+### a.  Search
 - Logged-in users can search for students, teachers, and classes by name. 
 
-## 10. Notifications
+### b. Notifications
 - Users can be notified via email of a change in enrollment.
 
 
