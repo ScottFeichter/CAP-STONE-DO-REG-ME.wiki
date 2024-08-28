@@ -27,6 +27,15 @@
 - Logged-in users can create, read, update, and delete a facility. 
 
 
+# Students
+### I. Means Based Discounts 
+- Logged-in users can create, read, update, and delete a discount rate.
+
+### II. Students
+- Logged-in users can create, read, update, and delete a student. 
+- Logged-in users can view a students schedule and manage enrollment without schedule conflicts. 
+
+
 # Classes
 ### I. Class Names
 - Logged-in users can create and read a className.
@@ -42,13 +51,6 @@
 - Logged-in users can add a classInstance and/or drop a classInstance for students.
 
 
-# Students
-### I. Means Based Discounts 
-- Logged-in users can create, read, update, and delete a discount rate.
-
-### II. Students
-- Logged-in users can create, read, update, and delete a student. 
-- Logged-in users can view a students schedule and manage enrollment without schedule conflicts. 
 
 
 # BONUS FEATURES
