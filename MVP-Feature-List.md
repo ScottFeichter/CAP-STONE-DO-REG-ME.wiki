@@ -28,12 +28,20 @@
 
 
 # Students
-### I. Means Based Discounts 
-- Logged-in users can create, read, update, and delete a discount rate.
+### I. Households 
+- Logged-in users can create, read, update, and delete a household.
 
 ### II. Students
 - Logged-in users can create, read, update, and delete a student. 
 - Logged-in users can view a students schedule and manage enrollment without schedule conflicts. 
+
+
+# Discounts
+### I. Means Based Discounts 
+- Logged-in users can create, read, update, and delete an income based discount rate.
+
+### II. Special Circumstances Discounts 
+- Logged-in users can create, read, update, and delete a discount rate based on special circumstances.
 
 
 # Classes
